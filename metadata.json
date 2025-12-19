@@ -1,0 +1,8 @@
+{
+  "name": "Eventify Pro - ",
+  "description": "A comprehensive event management platform featuring host approval workflows, Razorpay ticket payments, Resend email notifications, QR code check-ins, and a robust admin dashboard.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
